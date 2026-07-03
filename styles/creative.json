@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "خلاق",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "background", "color": "#fffbeb", "name": "Background" },
+				{ "slug": "foreground", "color": "#1c1917", "name": "Foreground" },
+				{ "slug": "primary", "color": "#ea580c", "name": "Primary" },
+				{ "slug": "primary-foreground", "color": "#ffffff", "name": "Primary foreground" },
+				{ "slug": "secondary", "color": "#db2777", "name": "Secondary" },
+				{ "slug": "accent", "color": "#0891b2", "name": "Accent" },
+				{ "slug": "muted", "color": "#fef3c7", "name": "Muted" },
+				{ "slug": "muted-foreground", "color": "#78716c", "name": "Muted foreground" },
+				{ "slug": "border", "color": "#fde68a", "name": "Border" }
+			],
+			"gradients": [
+				{
+					"slug": "primary-to-secondary",
+					"gradient": "linear-gradient(135deg, #ea580c 0%, #db2777 100%)",
+					"name": "Primary to secondary"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--serif)"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "800"
+				}
+			},
+			"button": {
+				"border": {
+					"radius": "999px"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "روشن",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "background", "color": "#fafafa", "name": "Background" },
+				{ "slug": "foreground", "color": "#1e293b", "name": "Foreground" },
+				{ "slug": "primary", "color": "#7c3aed", "name": "Primary" },
+				{ "slug": "primary-foreground", "color": "#ffffff", "name": "Primary foreground" },
+				{ "slug": "secondary", "color": "#ec4899", "name": "Secondary" },
+				{ "slug": "accent", "color": "#f59e0b", "name": "Accent" },
+				{ "slug": "muted", "color": "#f5f3ff", "name": "Muted" },
+				{ "slug": "muted-foreground", "color": "#94a3b8", "name": "Muted foreground" },
+				{ "slug": "border", "color": "#e2e8f0", "name": "Border" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--background)",
+			"text": "var(--wp--preset--color--foreground)"
+		}
+	}
+}
